@@ -1,0 +1,6 @@
+{
+  "appId": "com.vetrivel.billsolution",
+  "appName": "Bill Solution",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
